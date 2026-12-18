@@ -1,0 +1,46 @@
+{
+  "rows": 750,
+  "features_used": [
+    "Annual_Income_INR",
+    "Annual_Spend_INR",
+    "Store_Visits_Per_Month",
+    "Loyalty_Score"
+  ],
+  "k_selected": 3,
+  "silhouette_score_k3": 0.5253369711173784,
+  "cluster_counts": {
+    "0": 270,
+    "1": 142,
+    "2": 338
+  },
+  "segment_profiles": [
+    {
+      "Cluster": 0,
+      "Annual_Income_INR": 30365.49,
+      "Annual_Spend_INR": 926.84,
+      "Store_Visits_Per_Month": 2.04,
+      "Loyalty_Score": 2.5,
+      "Customer_Count": 270,
+      "Segment_Name": "Lower Spend"
+    },
+    {
+      "Cluster": 1,
+      "Annual_Income_INR": 118727.28,
+      "Annual_Spend_INR": 6485.15,
+      "Store_Visits_Per_Month": 8.44,
+      "Loyalty_Score": 7.94,
+      "Customer_Count": 142,
+      "Segment_Name": "Higher Spend"
+    },
+    {
+      "Cluster": 2,
+      "Annual_Income_INR": 64981.38,
+      "Annual_Spend_INR": 2551.59,
+      "Store_Visits_Per_Month": 4.85,
+      "Loyalty_Score": 5.47,
+      "Customer_Count": 338,
+      "Segment_Name": "Mid Spend"
+    }
+  ],
+  "data_note": "Synthetic practice dataset; not real customer data."
+}

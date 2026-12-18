@@ -1,0 +1,5 @@
+                  model  mean_cv_f1_macro  std_cv_f1_macro  accuracy  precision_macro  recall_macro  f1_macro
+ Support Vector Machine          0.993825         0.012351  0.972222         0.977778      0.966667  0.970962
+  Random Forest (tuned)          0.985974         0.017210  1.000000         1.000000      1.000000  1.000000
+    Logistic Regression          0.979830         0.027771  0.972222         0.977778      0.966667  0.970962
+Random Forest (default)          0.978923         0.028548  1.000000         1.000000      1.000000  1.000000

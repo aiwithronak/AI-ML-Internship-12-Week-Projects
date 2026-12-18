@@ -1,0 +1,22 @@
+TASK 12 FINAL SUBMISSION CHECKLIST
+
+Project execution:
+[ ] Install dependencies from requirements.txt
+[ ] Run python prepare_data.py
+[ ] Run python train_capstone.py
+[ ] Open and Run All cells in Task12_End_to_End_Capstone.ipynb
+[ ] Run python -m streamlit run app.py
+[ ] Test the form with a sample set of values
+
+Evidence to capture yourself:
+[ ] Dataset head, feature summary and class distribution
+[ ] EDA charts
+[ ] Model comparison table
+[ ] Hyperparameter search results
+[ ] Confusion matrix and evaluation metrics
+[ ] Running Streamlit form and a sample prediction
+
+Submission:
+[ ] Submit this complete project folder/ZIP
+[ ] Submit FINAL_PROJECT_REPORT.md (or export it to PDF if the institute requires PDF)
+[ ] Add a public deployment URL only if you actually deploy and test it

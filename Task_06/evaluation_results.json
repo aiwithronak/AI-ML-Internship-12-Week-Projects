@@ -1,0 +1,35 @@
+{
+  "train_rows": 720,
+  "test_rows": 180,
+  "best_model_by_lowest_RMSE": "Multiple Linear Regression",
+  "metrics": [
+    {
+      "Model": "Simple Linear Regression (Area only)",
+      "MAE_INR": 712893.9321614428,
+      "MSE_INR2": 814303210548.3844,
+      "RMSE_INR": 902387.5057581329,
+      "R2_Score": 0.7978648551669645
+    },
+    {
+      "Model": "Multiple Linear Regression",
+      "MAE_INR": 431552.4443299171,
+      "MSE_INR2": 285815403384.74133,
+      "RMSE_INR": 534617.0623771199,
+      "R2_Score": 0.9290518111554782
+    },
+    {
+      "Model": "Decision Tree Regression",
+      "MAE_INR": 568933.7939644326,
+      "MSE_INR2": 522706274006.3458,
+      "RMSE_INR": 722984.2833743662,
+      "R2_Score": 0.8702481986651445
+    },
+    {
+      "Model": "Random Forest Regression",
+      "MAE_INR": 457378.4576640533,
+      "MSE_INR2": 350285789475.07294,
+      "RMSE_INR": 591849.4652148238,
+      "R2_Score": 0.9130482750512366
+    }
+  ]
+}

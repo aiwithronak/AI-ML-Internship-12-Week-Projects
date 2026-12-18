@@ -1,0 +1,1 @@
+Before submitting, run the training script and Streamlit app yourself. Take genuine screenshots from VS Code/Jupyter and the running browser UI. Do not claim the app has been deployed publicly; it runs locally unless you separately deploy it.

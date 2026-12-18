@@ -1,0 +1,1 @@
+CNN handwritten digit classification results\nTest accuracy: 0.9741\nWeighted precision: 0.9742\nWeighted recall: 0.9741\nWeighted F1: 0.9737\nEpochs: 30\n

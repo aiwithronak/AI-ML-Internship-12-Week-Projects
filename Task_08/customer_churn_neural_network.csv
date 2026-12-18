@@ -1,0 +1,901 @@
+Age,Tenure_Months,Monthly_Charges,Support_Calls,Contract,Internet_Service,Payment_Method,Churn
+22,1,454,2,Two-Year,Fiber,Card,0
+59,4,1565,1,Monthly,DSL,Bank Transfer,0
+52,16,1528,0,Monthly,Fiber,Cash,0
+41,64,1000,1,Two-Year,DSL,Card,0
+40,34,645,1,Annual,DSL,Cash,0
+63,52,422,1,Monthly,DSL,Card,1
+22,30,323,1,Monthly,Fiber,Cash,0
+54,13,1600,1,Monthly,Fiber,Bank Transfer,0
+28,27,542,0,Annual,Fiber,Cash,0
+22,7,2891,0,Monthly,Fiber,Cash,1
+45,56,961,0,Two-Year,DSL,Card,1
+69,14,2062,1,Two-Year,Fiber,Bank Transfer,0
+56,28,2119,4,Monthly,Fiber,Cash,1
+58,71,1638,3,Annual,Fiber,Card,0
+56,43,2686,1,Monthly,DSL,Cash,1
+59,34,598,3,Monthly,Fiber,Card,1
+45,40,932,1,Annual,DSL,Bank Transfer,0
+24,57,981,1,Monthly,Fiber,Bank Transfer,0
+62,19,665,2,Monthly,None,Cash,0
+41,46,1096,0,Monthly,DSL,Cash,1
+44,63,1144,1,Monthly,Fiber,Bank Transfer,0
+37,42,2365,2,Monthly,Fiber,Card,0
+27,33,1114,1,Annual,Fiber,Bank Transfer,0
+67,11,2667,0,Annual,Fiber,Bank Transfer,1
+59,18,2386,1,Annual,Fiber,Cash,0
+52,69,2735,0,Annual,None,Cash,0
+39,39,584,0,Monthly,DSL,Bank Transfer,1
+61,22,2959,1,Annual,Fiber,Cash,1
+46,31,1958,6,Monthly,DSL,Card,0
+41,42,2953,2,Monthly,Fiber,Card,1
+41,39,1258,3,Two-Year,None,Card,0
+30,51,2874,1,Monthly,Fiber,Cash,0
+22,19,1889,1,Monthly,DSL,Card,0
+47,47,493,0,Monthly,DSL,Bank Transfer,0
+65,32,1407,0,Monthly,Fiber,Cash,1
+21,68,672,3,Monthly,Fiber,Cash,1
+63,12,2842,0,Monthly,Fiber,Cash,1
+61,11,1122,0,Two-Year,None,Card,0
+32,34,900,0,Monthly,DSL,Bank Transfer,0
+51,37,1793,1,Monthly,DSL,Bank Transfer,0
+26,50,1448,3,Monthly,DSL,Cash,0
+58,30,561,0,Annual,DSL,Bank Transfer,0
+55,66,2505,0,Monthly,Fiber,Bank Transfer,0
+36,35,2584,0,Monthly,DSL,Card,1
+21,10,2306,0,Monthly,DSL,Card,0
+69,9,1965,2,Annual,Fiber,Bank Transfer,0
+41,71,1387,1,Annual,None,Card,1
+65,10,1764,4,Annual,Fiber,Bank Transfer,0
+53,69,1707,0,Annual,Fiber,Cash,0
+59,21,746,0,Monthly,DSL,Bank Transfer,0
+58,7,520,2,Monthly,Fiber,Bank Transfer,0
+28,22,984,2,Monthly,Fiber,Card,0
+37,45,1527,1,Monthly,Fiber,Bank Transfer,1
+42,31,733,1,Monthly,DSL,Bank Transfer,1
+44,57,588,0,Monthly,DSL,Card,0
+20,44,2601,1,Monthly,Fiber,Card,0
+46,29,1312,1,Annual,Fiber,Cash,0
+26,46,1877,0,Monthly,Fiber,Cash,0
+57,70,1715,1,Annual,None,Bank Transfer,0
+54,30,2285,1,Annual,Fiber,Cash,1
+66,12,2298,2,Monthly,None,Card,1
+57,30,1099,1,Monthly,None,Card,1
+37,61,2590,1,Annual,Fiber,Cash,0
+69,16,1302,1,Annual,DSL,Card,0
+39,69,2555,3,Monthly,DSL,Bank Transfer,0
+35,43,1393,0,Monthly,DSL,Card,0
+65,44,599,3,Annual,Fiber,Card,0
+37,23,2352,3,Annual,DSL,Bank Transfer,1
+22,67,381,3,Monthly,DSL,Bank Transfer,0
+42,3,2386,2,Monthly,DSL,Cash,1
+60,22,416,2,Two-Year,None,Cash,0
+28,31,858,1,Monthly,Fiber,Bank Transfer,0
+42,35,1929,0,Two-Year,DSL,Bank Transfer,0
+24,35,2843,3,Monthly,None,Card,1
+54,11,1403,0,Monthly,Fiber,Card,0
+43,17,625,1,Monthly,Fiber,Card,1
+35,7,929,0,Monthly,Fiber,Cash,1
+30,42,2720,0,Two-Year,None,Card,0
+47,26,2262,3,Monthly,Fiber,Bank Transfer,1
+53,41,571,0,Two-Year,DSL,Cash,0
+67,43,1339,1,Monthly,Fiber,Cash,0
+41,51,1014,0,Two-Year,Fiber,Bank Transfer,0
+26,40,780,0,Two-Year,DSL,Card,0
+62,47,2586,1,Annual,Fiber,Bank Transfer,0
+51,43,1968,2,Monthly,None,Bank Transfer,0
+55,47,784,2,Annual,Fiber,Card,0
+23,45,2057,2,Monthly,None,Cash,0
+34,23,1417,0,Two-Year,Fiber,Cash,0
+58,18,466,1,Monthly,None,Card,0
+62,57,1515,1,Monthly,DSL,Card,0
+41,25,800,0,Monthly,Fiber,Card,0
+60,40,962,1,Annual,Fiber,Cash,0
+62,15,2674,0,Two-Year,Fiber,Card,1
+38,32,2218,0,Monthly,DSL,Cash,1
+65,39,662,1,Annual,DSL,Cash,0
+33,46,2599,1,Two-Year,Fiber,Bank Transfer,0
+30,38,1851,3,Monthly,Fiber,Bank Transfer,1
+54,26,2662,6,Monthly,DSL,Cash,1
+51,70,2317,0,Annual,DSL,Cash,0
+25,37,1216,0,Annual,DSL,Card,0
+62,59,1744,1,Monthly,Fiber,Card,1
+28,54,1733,1,Annual,DSL,Bank Transfer,0
+60,41,2244,2,Monthly,None,Card,0
+18,64,970,0,Two-Year,Fiber,Card,0
+60,10,1199,5,Two-Year,Fiber,Cash,0
+59,67,961,1,Annual,Fiber,Bank Transfer,0
+59,62,1099,2,Monthly,DSL,Bank Transfer,1
+53,37,735,1,Monthly,Fiber,Card,1
+42,53,398,0,Monthly,None,Card,0
+55,38,2838,0,Monthly,DSL,Card,1
+32,20,500,0,Annual,DSL,Bank Transfer,0
+59,58,2698,3,Monthly,DSL,Card,1
+47,18,308,0,Monthly,Fiber,Bank Transfer,0
+42,23,2399,0,Monthly,DSL,Card,1
+44,38,1187,1,Monthly,Fiber,Bank Transfer,0
+48,61,1698,1,Monthly,DSL,Bank Transfer,0
+19,28,1062,2,Annual,None,Card,0
+25,36,1625,0,Annual,DSL,Bank Transfer,1
+31,3,1519,1,Monthly,None,Card,1
+24,9,1730,1,Two-Year,Fiber,Card,1
+41,5,1362,0,Two-Year,DSL,Cash,0
+53,6,1749,2,Monthly,DSL,Cash,1
+52,63,2529,1,Annual,DSL,Bank Transfer,0
+42,61,1473,0,Monthly,Fiber,Cash,0
+63,60,1276,2,Monthly,Fiber,Bank Transfer,0
+47,5,655,0,Monthly,DSL,Card,1
+22,6,1271,2,Monthly,Fiber,Cash,0
+58,21,639,1,Two-Year,DSL,Bank Transfer,0
+48,41,792,1,Two-Year,DSL,Bank Transfer,0
+51,25,2872,0,Annual,None,Bank Transfer,0
+47,36,541,1,Annual,Fiber,Card,1
+47,13,1601,4,Annual,None,Cash,0
+22,53,2553,2,Two-Year,Fiber,Bank Transfer,0
+47,23,2874,2,Monthly,Fiber,Bank Transfer,0
+60,5,696,1,Monthly,DSL,Card,0
+34,54,741,0,Annual,Fiber,Cash,0
+49,66,1306,1,Monthly,Fiber,Card,0
+19,2,1797,3,Monthly,Fiber,Card,1
+36,32,2892,0,Monthly,DSL,Cash,0
+41,60,861,0,Annual,DSL,Card,0
+70,51,744,0,Monthly,Fiber,Bank Transfer,0
+29,62,983,2,Monthly,Fiber,Cash,0
+32,30,2661,2,Monthly,DSL,Cash,1
+39,27,381,0,Monthly,Fiber,Bank Transfer,1
+70,52,1326,2,Two-Year,DSL,Cash,0
+63,12,621,3,Monthly,None,Cash,1
+19,18,724,0,Annual,DSL,Cash,0
+30,44,2776,1,Annual,None,Card,1
+61,49,304,2,Monthly,DSL,Cash,1
+21,9,1168,3,Annual,DSL,Card,0
+63,37,2772,3,Annual,Fiber,Cash,1
+32,27,1942,1,Annual,Fiber,Card,0
+66,37,493,0,Monthly,DSL,Card,0
+33,70,1556,0,Monthly,Fiber,Card,1
+41,6,2922,1,Two-Year,None,Bank Transfer,0
+53,72,1381,1,Annual,DSL,Card,0
+24,33,1727,2,Two-Year,None,Card,1
+47,56,1736,2,Two-Year,Fiber,Bank Transfer,0
+44,31,2083,0,Monthly,Fiber,Cash,1
+59,23,805,5,Annual,DSL,Bank Transfer,0
+70,56,2567,2,Monthly,Fiber,Bank Transfer,1
+53,50,2970,0,Annual,DSL,Bank Transfer,0
+39,11,685,2,Monthly,DSL,Bank Transfer,1
+39,51,2510,2,Monthly,None,Bank Transfer,1
+40,55,2506,1,Annual,DSL,Bank Transfer,0
+61,28,2303,1,Annual,Fiber,Card,0
+35,67,1301,3,Annual,Fiber,Card,1
+26,47,1566,0,Monthly,DSL,Cash,1
+35,25,2566,2,Monthly,Fiber,Bank Transfer,1
+19,1,712,0,Two-Year,Fiber,Card,0
+23,49,2538,2,Monthly,Fiber,Card,1
+22,16,2786,2,Monthly,Fiber,Cash,1
+58,55,2141,1,Annual,DSL,Card,0
+56,38,1222,3,Monthly,Fiber,Card,1
+54,34,1810,2,Annual,DSL,Cash,0
+42,12,435,0,Monthly,Fiber,Bank Transfer,1
+56,52,2816,0,Annual,DSL,Bank Transfer,0
+26,12,1224,4,Two-Year,Fiber,Cash,0
+65,31,454,1,Two-Year,None,Card,1
+44,61,2445,1,Annual,Fiber,Bank Transfer,0
+67,67,2076,2,Monthly,DSL,Cash,0
+26,72,1981,1,Annual,Fiber,Bank Transfer,1
+44,69,446,3,Annual,Fiber,Card,0
+54,41,2328,0,Annual,Fiber,Cash,1
+44,15,2021,0,Annual,DSL,Cash,0
+41,61,2443,0,Annual,None,Card,1
+26,58,2534,0,Annual,Fiber,Card,0
+38,72,872,0,Annual,Fiber,Cash,0
+30,47,868,1,Monthly,DSL,Card,1
+33,11,2795,0,Monthly,DSL,Cash,1
+54,37,1734,3,Annual,Fiber,Card,0
+51,33,1483,2,Monthly,DSL,Cash,1
+50,61,1075,2,Two-Year,DSL,Cash,0
+37,29,2025,1,Annual,DSL,Bank Transfer,1
+68,24,2336,1,Monthly,Fiber,Card,0
+22,6,306,0,Annual,Fiber,Bank Transfer,0
+36,61,1792,0,Annual,Fiber,Cash,0
+24,55,2983,1,Annual,DSL,Cash,1
+35,3,1058,2,Monthly,Fiber,Card,1
+68,32,1058,1,Two-Year,DSL,Bank Transfer,1
+37,35,2671,0,Monthly,DSL,Cash,1
+66,34,467,2,Annual,DSL,Card,0
+44,67,1373,1,Monthly,Fiber,Cash,1
+55,11,1537,2,Annual,Fiber,Card,0
+42,23,2455,1,Annual,Fiber,Cash,0
+32,14,648,3,Annual,DSL,Card,0
+58,18,1472,1,Monthly,None,Card,0
+69,66,711,0,Annual,Fiber,Bank Transfer,0
+31,68,2427,0,Annual,None,Bank Transfer,0
+59,4,2007,2,Monthly,Fiber,Card,1
+31,46,1641,3,Two-Year,Fiber,Bank Transfer,0
+55,17,1361,2,Annual,Fiber,Card,1
+59,14,713,1,Two-Year,DSL,Cash,0
+41,22,2789,2,Two-Year,Fiber,Card,1
+57,14,2049,1,Two-Year,Fiber,Bank Transfer,0
+32,36,1162,2,Annual,DSL,Cash,0
+22,72,1418,2,Annual,DSL,Card,0
+23,43,2261,0,Monthly,Fiber,Card,0
+41,53,2243,0,Monthly,Fiber,Cash,0
+65,36,1545,0,Annual,DSL,Card,0
+24,2,1118,2,Monthly,Fiber,Cash,1
+42,7,2082,0,Two-Year,Fiber,Bank Transfer,1
+55,20,2077,1,Monthly,DSL,Cash,1
+28,18,1919,1,Monthly,Fiber,Card,0
+56,61,496,1,Monthly,DSL,Card,0
+34,61,1576,1,Monthly,Fiber,Cash,0
+60,62,1958,1,Monthly,Fiber,Cash,0
+48,46,2866,3,Monthly,Fiber,Cash,1
+46,41,1719,1,Annual,Fiber,Card,0
+27,47,1225,0,Monthly,Fiber,Bank Transfer,0
+42,30,1801,0,Monthly,Fiber,Bank Transfer,1
+63,49,778,0,Monthly,None,Bank Transfer,1
+19,58,544,4,Monthly,DSL,Card,0
+58,55,2131,2,Monthly,Fiber,Bank Transfer,1
+44,45,2963,2,Annual,DSL,Bank Transfer,0
+56,5,2585,5,Annual,DSL,Card,1
+53,53,1876,1,Monthly,DSL,Bank Transfer,1
+40,27,408,1,Annual,Fiber,Card,1
+34,54,2968,1,Monthly,Fiber,Card,1
+51,39,1514,1,Monthly,Fiber,Card,0
+25,64,1082,1,Two-Year,Fiber,Bank Transfer,0
+48,25,2710,0,Monthly,Fiber,Card,0
+23,68,2316,2,Two-Year,None,Bank Transfer,0
+52,61,2324,2,Monthly,None,Bank Transfer,0
+51,24,1050,1,Monthly,Fiber,Cash,1
+22,35,2978,1,Monthly,Fiber,Card,0
+58,39,1523,0,Monthly,Fiber,Bank Transfer,0
+40,56,1735,0,Two-Year,Fiber,Card,1
+59,50,2328,1,Monthly,DSL,Bank Transfer,1
+20,62,2082,1,Two-Year,Fiber,Bank Transfer,0
+27,27,765,1,Two-Year,DSL,Cash,0
+44,37,1116,1,Annual,None,Bank Transfer,0
+27,32,1275,2,Monthly,DSL,Cash,1
+35,66,2859,0,Monthly,DSL,Card,0
+53,22,2229,2,Monthly,DSL,Card,1
+25,43,1289,0,Annual,Fiber,Card,0
+53,9,2284,2,Monthly,Fiber,Bank Transfer,0
+23,62,2294,2,Two-Year,DSL,Card,0
+27,28,1364,1,Annual,Fiber,Card,0
+49,25,1388,0,Monthly,DSL,Card,1
+60,42,2715,0,Annual,Fiber,Cash,0
+27,36,1817,1,Monthly,Fiber,Cash,0
+33,62,703,0,Two-Year,Fiber,Card,0
+67,39,2244,1,Monthly,None,Cash,1
+70,38,1892,3,Two-Year,Fiber,Card,0
+48,8,1674,0,Annual,Fiber,Bank Transfer,1
+41,2,2258,1,Two-Year,Fiber,Card,0
+36,29,2750,0,Monthly,DSL,Bank Transfer,1
+50,72,1192,0,Annual,None,Cash,0
+49,67,1432,0,Monthly,Fiber,Cash,0
+33,46,811,1,Annual,None,Bank Transfer,0
+19,46,2047,0,Monthly,Fiber,Bank Transfer,1
+26,29,1387,2,Monthly,DSL,Cash,1
+68,13,1224,1,Monthly,Fiber,Card,0
+40,1,2181,2,Monthly,Fiber,Bank Transfer,1
+43,25,1402,5,Monthly,DSL,Card,1
+42,23,1554,3,Annual,DSL,Cash,1
+59,14,1488,1,Monthly,Fiber,Bank Transfer,0
+21,19,998,1,Annual,DSL,Bank Transfer,0
+22,2,639,2,Monthly,None,Bank Transfer,1
+32,44,2534,1,Annual,Fiber,Card,0
+43,67,547,2,Annual,DSL,Card,0
+53,50,1177,0,Monthly,DSL,Cash,0
+44,33,2102,0,Annual,Fiber,Card,0
+41,31,654,3,Two-Year,None,Card,0
+67,23,2070,2,Annual,Fiber,Card,0
+26,11,2280,0,Monthly,DSL,Cash,0
+48,44,2090,2,Monthly,Fiber,Card,0
+46,41,1123,2,Annual,Fiber,Cash,0
+43,1,353,0,Monthly,DSL,Bank Transfer,0
+60,30,2696,1,Annual,DSL,Cash,0
+32,21,1182,0,Monthly,None,Bank Transfer,0
+68,13,2474,2,Annual,None,Card,0
+35,51,834,1,Monthly,Fiber,Bank Transfer,0
+46,38,738,2,Monthly,Fiber,Bank Transfer,0
+45,46,2401,2,Two-Year,Fiber,Card,1
+63,52,2838,2,Two-Year,Fiber,Bank Transfer,1
+41,71,2624,0,Two-Year,Fiber,Card,0
+33,58,2329,1,Two-Year,None,Cash,0
+19,45,966,0,Monthly,DSL,Cash,1
+37,64,2766,0,Monthly,Fiber,Card,1
+61,35,2103,1,Monthly,Fiber,Bank Transfer,0
+18,71,765,1,Monthly,DSL,Bank Transfer,0
+65,55,649,0,Monthly,Fiber,Card,0
+46,47,2653,1,Two-Year,Fiber,Bank Transfer,0
+25,66,1043,1,Monthly,Fiber,Card,1
+34,38,2368,0,Monthly,Fiber,Card,0
+47,52,674,0,Monthly,Fiber,Cash,0
+34,21,1057,1,Monthly,DSL,Bank Transfer,0
+23,70,1065,2,Monthly,Fiber,Cash,0
+53,45,1059,1,Annual,DSL,Bank Transfer,0
+53,57,2122,1,Monthly,DSL,Cash,0
+24,34,2769,1,Annual,None,Cash,0
+32,63,2758,2,Two-Year,Fiber,Bank Transfer,0
+30,6,2302,2,Annual,Fiber,Bank Transfer,1
+52,9,847,4,Annual,Fiber,Bank Transfer,0
+56,37,2894,1,Monthly,Fiber,Cash,1
+56,53,1764,0,Monthly,Fiber,Bank Transfer,0
+67,59,1774,2,Monthly,DSL,Bank Transfer,0
+58,32,2194,2,Two-Year,Fiber,Card,0
+34,47,2377,2,Annual,Fiber,Cash,0
+23,40,2873,0,Monthly,Fiber,Bank Transfer,0
+50,70,1873,0,Monthly,DSL,Card,0
+66,48,1947,1,Annual,None,Bank Transfer,0
+69,31,2313,1,Annual,DSL,Bank Transfer,0
+30,70,989,2,Annual,DSL,Card,0
+30,8,1131,1,Two-Year,DSL,Cash,0
+19,71,1989,2,Annual,DSL,Cash,0
+25,12,473,0,Annual,Fiber,Cash,0
+47,21,1165,2,Monthly,DSL,Bank Transfer,0
+46,60,2239,1,Monthly,DSL,Card,0
+37,53,2936,1,Two-Year,Fiber,Card,0
+34,70,1703,1,Annual,DSL,Cash,0
+61,54,1379,1,Monthly,Fiber,Card,1
+42,46,1489,1,Annual,DSL,Cash,0
+60,25,2151,1,Monthly,Fiber,Cash,1
+69,1,1770,2,Annual,DSL,Card,0
+34,9,362,2,Monthly,None,Cash,0
+28,22,1756,2,Annual,Fiber,Card,1
+68,3,1380,1,Monthly,Fiber,Bank Transfer,0
+51,37,2192,0,Monthly,Fiber,Bank Transfer,1
+33,56,2663,1,Monthly,Fiber,Cash,0
+50,70,2899,4,Annual,None,Bank Transfer,0
+45,36,1948,2,Monthly,Fiber,Cash,1
+65,64,1279,1,Monthly,Fiber,Bank Transfer,0
+31,71,1499,0,Annual,Fiber,Cash,0
+70,62,776,1,Monthly,None,Cash,0
+67,34,2827,1,Monthly,Fiber,Cash,0
+27,24,2588,0,Monthly,DSL,Bank Transfer,1
+26,71,2606,0,Two-Year,Fiber,Bank Transfer,0
+46,18,1186,0,Monthly,Fiber,Cash,1
+20,30,1170,0,Monthly,DSL,Cash,0
+33,6,2613,0,Monthly,Fiber,Cash,1
+41,58,1770,0,Monthly,DSL,Bank Transfer,1
+69,47,2203,0,Monthly,Fiber,Cash,0
+70,7,1623,1,Monthly,DSL,Cash,1
+26,16,1495,1,Monthly,DSL,Cash,1
+65,40,2007,0,Monthly,DSL,Card,0
+22,39,2495,0,Two-Year,Fiber,Bank Transfer,0
+57,58,1202,0,Monthly,DSL,Cash,0
+62,20,2485,4,Monthly,None,Cash,0
+65,67,959,1,Two-Year,Fiber,Cash,0
+29,33,1388,3,Two-Year,Fiber,Card,0
+65,60,2765,2,Annual,DSL,Card,0
+24,18,2877,1,Monthly,Fiber,Cash,1
+45,3,2795,2,Monthly,DSL,Cash,0
+42,4,1153,1,Monthly,DSL,Card,1
+34,27,2577,4,Monthly,Fiber,Bank Transfer,0
+19,69,2828,0,Monthly,DSL,Cash,1
+58,4,2942,1,Annual,DSL,Card,0
+35,27,356,1,Monthly,Fiber,Cash,0
+53,8,2312,1,Annual,None,Card,0
+39,68,2992,1,Monthly,Fiber,Card,1
+37,49,2365,2,Monthly,Fiber,Cash,0
+64,55,929,1,Annual,DSL,Bank Transfer,0
+23,52,2359,0,Two-Year,Fiber,Bank Transfer,0
+57,48,584,1,Monthly,DSL,Cash,1
+57,56,1598,1,Annual,Fiber,Card,0
+38,1,1991,2,Monthly,Fiber,Bank Transfer,1
+31,63,1532,4,Monthly,Fiber,Bank Transfer,0
+18,54,2190,1,Annual,DSL,Cash,1
+67,54,948,2,Monthly,DSL,Card,0
+68,29,1937,1,Monthly,DSL,Bank Transfer,0
+30,58,2041,2,Monthly,None,Bank Transfer,0
+19,28,2011,2,Monthly,DSL,Bank Transfer,1
+24,4,1081,1,Monthly,DSL,Cash,0
+21,66,1124,1,Monthly,DSL,Bank Transfer,0
+62,17,996,2,Two-Year,None,Cash,0
+65,8,1547,1,Annual,DSL,Cash,0
+26,45,1882,2,Monthly,None,Cash,1
+57,17,1279,0,Monthly,Fiber,Cash,1
+27,62,1407,3,Annual,Fiber,Bank Transfer,0
+37,32,1073,1,Monthly,DSL,Card,0
+49,1,891,0,Monthly,Fiber,Cash,1
+56,69,2075,2,Annual,Fiber,Bank Transfer,0
+64,38,2504,1,Monthly,None,Card,0
+20,19,1085,1,Monthly,Fiber,Card,0
+28,49,2624,1,Monthly,Fiber,Card,1
+32,39,1842,1,Monthly,Fiber,Cash,0
+34,3,752,0,Monthly,Fiber,Card,1
+70,55,1288,1,Two-Year,DSL,Cash,0
+59,29,320,1,Monthly,None,Bank Transfer,0
+34,51,405,3,Annual,None,Card,0
+69,65,1207,1,Annual,DSL,Bank Transfer,0
+44,44,1527,1,Monthly,DSL,Cash,0
+44,49,2454,0,Monthly,Fiber,Cash,1
+40,19,662,1,Monthly,None,Bank Transfer,0
+25,18,2566,1,Annual,Fiber,Bank Transfer,0
+67,30,933,0,Monthly,Fiber,Card,1
+18,62,673,1,Annual,None,Card,0
+27,38,2190,1,Two-Year,None,Bank Transfer,0
+30,26,2391,1,Annual,Fiber,Bank Transfer,0
+32,57,1933,2,Two-Year,DSL,Card,0
+24,62,612,2,Annual,Fiber,Cash,0
+18,65,611,1,Two-Year,Fiber,Bank Transfer,0
+53,22,1353,2,Annual,Fiber,Card,0
+69,52,1517,1,Annual,Fiber,Cash,0
+24,43,2997,2,Annual,DSL,Card,0
+33,33,1073,3,Two-Year,Fiber,Cash,0
+44,29,820,2,Monthly,DSL,Card,1
+67,9,2854,1,Annual,Fiber,Bank Transfer,0
+54,20,715,2,Monthly,None,Bank Transfer,0
+58,40,371,0,Two-Year,DSL,Cash,0
+48,64,1441,1,Monthly,None,Card,1
+40,63,1383,0,Annual,Fiber,Cash,1
+28,14,1973,0,Annual,DSL,Bank Transfer,0
+63,49,2670,2,Two-Year,DSL,Card,0
+60,7,2819,0,Monthly,Fiber,Bank Transfer,1
+19,49,1082,3,Annual,Fiber,Cash,0
+55,25,2949,0,Annual,Fiber,Bank Transfer,0
+22,33,2008,0,Two-Year,Fiber,Card,0
+57,52,488,1,Two-Year,Fiber,Bank Transfer,0
+61,31,2834,0,Annual,Fiber,Bank Transfer,1
+24,59,672,3,Annual,Fiber,Card,0
+40,39,1889,1,Monthly,DSL,Card,0
+24,72,2435,1,Two-Year,Fiber,Cash,0
+48,46,973,1,Monthly,Fiber,Card,0
+67,22,1030,2,Annual,DSL,Bank Transfer,0
+22,56,1586,1,Annual,Fiber,Cash,1
+39,30,2689,1,Monthly,Fiber,Card,1
+69,39,903,0,Monthly,Fiber,Bank Transfer,0
+33,10,2091,3,Monthly,Fiber,Card,1
+25,9,1522,0,Two-Year,Fiber,Cash,1
+43,42,602,1,Monthly,Fiber,Bank Transfer,1
+44,14,2220,0,Monthly,Fiber,Cash,1
+53,72,2548,1,Annual,None,Cash,0
+34,62,1854,0,Monthly,None,Bank Transfer,0
+68,51,776,1,Two-Year,Fiber,Card,0
+45,53,720,1,Monthly,Fiber,Bank Transfer,1
+33,43,1443,1,Monthly,Fiber,Card,1
+68,5,1667,1,Monthly,DSL,Bank Transfer,0
+67,29,1791,2,Monthly,DSL,Card,0
+44,36,958,0,Monthly,Fiber,Cash,1
+19,66,1652,0,Annual,Fiber,Bank Transfer,0
+49,16,1097,0,Monthly,Fiber,Card,0
+47,36,2153,1,Monthly,None,Cash,1
+25,25,2451,1,Monthly,None,Cash,0
+51,10,2062,2,Monthly,Fiber,Bank Transfer,0
+62,8,303,0,Two-Year,DSL,Card,0
+23,27,2979,0,Monthly,Fiber,Bank Transfer,0
+56,6,364,1,Two-Year,DSL,Bank Transfer,0
+25,5,2999,1,Monthly,None,Cash,0
+57,26,385,2,Monthly,Fiber,Card,0
+40,15,1694,1,Monthly,Fiber,Cash,1
+18,40,586,1,Monthly,DSL,Card,0
+69,2,557,2,Annual,Fiber,Card,0
+26,22,2145,1,Monthly,DSL,Bank Transfer,1
+49,33,2265,1,Monthly,Fiber,Card,0
+27,70,619,1,Annual,None,Bank Transfer,0
+67,46,2937,1,Annual,Fiber,Bank Transfer,1
+57,64,1165,0,Two-Year,Fiber,Card,1
+60,25,1159,1,Two-Year,Fiber,Cash,1
+40,33,1102,2,Annual,Fiber,Card,0
+42,31,1545,2,Annual,Fiber,Cash,1
+51,64,780,0,Annual,DSL,Cash,0
+59,70,1447,0,Monthly,Fiber,Bank Transfer,1
+62,70,867,0,Annual,Fiber,Card,0
+18,55,438,2,Monthly,Fiber,Cash,0
+53,37,1295,1,Annual,Fiber,Card,1
+23,39,2115,2,Two-Year,None,Card,0
+33,71,2361,0,Monthly,None,Cash,0
+61,21,1254,2,Annual,Fiber,Bank Transfer,0
+31,25,1174,0,Two-Year,DSL,Cash,0
+60,65,2426,0,Monthly,DSL,Card,0
+42,28,2139,2,Monthly,None,Bank Transfer,0
+30,17,2547,3,Two-Year,Fiber,Cash,0
+35,41,2747,1,Two-Year,Fiber,Cash,1
+46,24,2518,2,Monthly,Fiber,Bank Transfer,1
+58,65,2829,2,Monthly,None,Cash,0
+50,66,1425,1,Annual,DSL,Card,0
+67,23,1366,0,Monthly,Fiber,Bank Transfer,0
+63,39,1168,1,Monthly,Fiber,Card,0
+57,71,935,1,Monthly,DSL,Cash,1
+49,54,2322,0,Monthly,None,Cash,1
+33,16,2229,1,Annual,Fiber,Cash,0
+39,43,2464,2,Annual,DSL,Cash,0
+24,45,752,3,Annual,Fiber,Card,0
+37,48,1626,2,Annual,Fiber,Bank Transfer,0
+67,2,899,3,Monthly,DSL,Cash,1
+40,22,2712,3,Monthly,DSL,Card,1
+24,62,1022,0,Monthly,None,Bank Transfer,0
+52,18,688,1,Monthly,Fiber,Cash,0
+69,22,1839,1,Monthly,Fiber,Bank Transfer,1
+63,24,2674,1,Monthly,Fiber,Cash,1
+32,13,2773,2,Monthly,Fiber,Bank Transfer,1
+42,12,559,3,Monthly,Fiber,Bank Transfer,1
+46,25,1180,1,Annual,Fiber,Bank Transfer,0
+31,63,714,0,Annual,Fiber,Bank Transfer,0
+32,1,1131,3,Two-Year,Fiber,Cash,1
+30,21,1741,1,Annual,Fiber,Cash,1
+70,5,1057,3,Annual,DSL,Card,0
+57,41,482,1,Monthly,Fiber,Cash,0
+62,19,1677,3,Annual,DSL,Bank Transfer,0
+61,58,442,0,Monthly,None,Bank Transfer,0
+68,43,912,0,Monthly,DSL,Card,0
+23,57,301,0,Monthly,Fiber,Bank Transfer,1
+64,46,534,2,Monthly,Fiber,Bank Transfer,0
+21,32,1478,0,Monthly,DSL,Bank Transfer,0
+43,62,2597,0,Annual,DSL,Card,0
+49,35,2392,1,Annual,Fiber,Cash,0
+36,69,566,1,Annual,Fiber,Bank Transfer,1
+25,72,394,1,Annual,DSL,Bank Transfer,0
+28,43,1213,2,Monthly,Fiber,Card,0
+61,49,2061,0,Monthly,DSL,Card,0
+34,19,2316,3,Annual,Fiber,Cash,0
+34,59,2523,0,Monthly,Fiber,Card,0
+66,49,1224,2,Monthly,DSL,Cash,0
+25,65,753,3,Monthly,Fiber,Cash,0
+66,20,371,0,Two-Year,DSL,Bank Transfer,0
+66,57,696,4,Annual,Fiber,Cash,1
+49,34,476,1,Monthly,Fiber,Bank Transfer,0
+26,14,2625,0,Annual,None,Cash,0
+26,13,1024,0,Monthly,Fiber,Card,1
+33,41,2523,1,Monthly,Fiber,Bank Transfer,0
+48,24,1794,0,Monthly,None,Bank Transfer,0
+26,8,1755,1,Monthly,DSL,Cash,1
+42,31,1528,0,Annual,DSL,Card,0
+24,48,2512,1,Monthly,Fiber,Cash,0
+46,23,417,2,Annual,Fiber,Card,0
+19,69,550,4,Monthly,DSL,Card,1
+55,57,1443,2,Annual,Fiber,Bank Transfer,0
+20,37,1365,3,Annual,Fiber,Card,0
+28,68,1773,0,Annual,DSL,Bank Transfer,0
+27,32,2292,1,Annual,Fiber,Cash,0
+62,11,1886,1,Two-Year,Fiber,Cash,1
+20,3,995,0,Monthly,Fiber,Card,0
+40,68,1184,1,Annual,Fiber,Bank Transfer,0
+49,70,2332,1,Annual,DSL,Bank Transfer,0
+45,54,844,1,Monthly,None,Card,0
+54,8,1661,1,Monthly,Fiber,Bank Transfer,0
+60,22,1755,2,Monthly,Fiber,Bank Transfer,0
+38,3,2326,1,Monthly,DSL,Cash,1
+61,4,2229,0,Monthly,Fiber,Card,0
+34,18,1555,1,Monthly,Fiber,Card,1
+70,42,1135,3,Annual,None,Cash,0
+44,5,1293,1,Monthly,DSL,Cash,1
+57,71,1411,0,Annual,Fiber,Card,1
+64,33,892,0,Monthly,None,Card,0
+60,19,1989,2,Annual,Fiber,Bank Transfer,0
+63,38,862,3,Monthly,None,Cash,0
+46,57,2052,3,Monthly,DSL,Card,1
+20,23,2329,1,Monthly,DSL,Card,1
+44,4,2897,1,Annual,None,Cash,0
+27,4,621,0,Monthly,DSL,Cash,1
+65,62,2352,0,Two-Year,Fiber,Cash,0
+30,9,532,1,Monthly,Fiber,Cash,1
+30,46,1210,0,Annual,DSL,Cash,0
+31,28,776,1,Monthly,DSL,Card,0
+52,56,738,3,Annual,Fiber,Card,1
+48,5,773,0,Monthly,DSL,Card,0
+68,65,418,1,Monthly,DSL,Card,0
+40,51,2523,3,Monthly,Fiber,Cash,1
+32,33,465,2,Monthly,Fiber,Bank Transfer,1
+20,15,1376,0,Monthly,Fiber,Card,0
+18,71,2188,0,Two-Year,Fiber,Card,0
+37,22,2975,1,Monthly,Fiber,Card,1
+67,36,2605,1,Monthly,Fiber,Bank Transfer,1
+45,29,670,3,Two-Year,Fiber,Bank Transfer,0
+65,17,2967,0,Monthly,Fiber,Card,1
+23,30,2065,1,Monthly,DSL,Cash,1
+22,11,785,5,Annual,Fiber,Card,0
+62,1,1512,2,Two-Year,None,Bank Transfer,0
+23,21,2779,1,Annual,None,Bank Transfer,1
+20,9,1361,0,Monthly,DSL,Bank Transfer,0
+39,30,796,0,Two-Year,None,Cash,0
+67,63,2663,0,Monthly,None,Cash,0
+54,12,2873,2,Two-Year,Fiber,Card,1
+23,1,2935,1,Annual,DSL,Bank Transfer,0
+62,8,2881,1,Two-Year,Fiber,Card,0
+62,37,2657,1,Monthly,DSL,Bank Transfer,0
+60,20,1527,3,Monthly,Fiber,Bank Transfer,1
+65,36,819,0,Annual,Fiber,Bank Transfer,0
+30,3,1966,4,Monthly,Fiber,Card,1
+69,24,896,3,Monthly,None,Card,0
+34,30,1577,2,Two-Year,Fiber,Card,0
+60,32,2072,1,Annual,Fiber,Card,0
+48,40,2856,0,Monthly,Fiber,Bank Transfer,1
+59,57,1080,2,Monthly,Fiber,Cash,0
+51,34,980,0,Monthly,DSL,Card,1
+52,61,2284,3,Monthly,DSL,Card,0
+50,39,317,1,Monthly,Fiber,Bank Transfer,1
+59,19,1829,1,Annual,Fiber,Cash,0
+57,17,2314,1,Annual,Fiber,Card,0
+25,24,1788,1,Monthly,Fiber,Card,0
+61,44,1337,2,Monthly,DSL,Bank Transfer,0
+46,18,2537,1,Annual,DSL,Bank Transfer,0
+35,66,1302,1,Annual,Fiber,Cash,0
+45,35,2219,1,Two-Year,DSL,Card,0
+69,63,1553,1,Monthly,Fiber,Card,0
+63,50,371,1,Annual,DSL,Bank Transfer,1
+62,25,1732,2,Monthly,DSL,Bank Transfer,1
+42,17,433,3,Monthly,DSL,Cash,1
+59,54,2814,1,Two-Year,DSL,Bank Transfer,0
+38,24,1924,2,Monthly,None,Bank Transfer,0
+54,18,1304,1,Monthly,Fiber,Card,1
+51,67,1613,2,Monthly,Fiber,Card,0
+31,35,1972,1,Monthly,Fiber,Cash,1
+32,4,1002,0,Monthly,DSL,Card,0
+21,36,1078,2,Annual,DSL,Bank Transfer,0
+25,34,1430,0,Monthly,DSL,Cash,1
+40,63,998,0,Monthly,DSL,Cash,1
+43,52,2347,1,Two-Year,Fiber,Card,0
+26,14,580,2,Monthly,DSL,Card,0
+40,11,2532,1,Two-Year,DSL,Cash,0
+50,44,1241,1,Monthly,Fiber,Cash,0
+30,4,1815,1,Annual,Fiber,Card,1
+35,23,726,2,Monthly,Fiber,Bank Transfer,1
+37,10,1340,2,Annual,Fiber,Card,0
+44,2,2338,0,Monthly,DSL,Cash,1
+37,67,1031,1,Two-Year,None,Cash,0
+57,7,657,0,Monthly,DSL,Card,0
+35,1,1709,1,Annual,Fiber,Bank Transfer,0
+40,68,738,2,Monthly,DSL,Bank Transfer,1
+38,14,1150,0,Monthly,DSL,Card,1
+27,59,1516,1,Monthly,Fiber,Card,0
+54,3,1823,1,Monthly,DSL,Cash,1
+30,12,2026,1,Monthly,Fiber,Bank Transfer,0
+33,8,2127,0,Annual,Fiber,Card,0
+60,51,2580,1,Monthly,Fiber,Card,1
+68,45,478,0,Monthly,Fiber,Bank Transfer,0
+53,35,1278,2,Monthly,None,Cash,1
+66,18,302,4,Monthly,Fiber,Bank Transfer,1
+63,7,325,3,Monthly,Fiber,Cash,1
+43,41,873,1,Annual,Fiber,Bank Transfer,0
+58,17,1915,2,Monthly,Fiber,Cash,0
+35,43,2716,2,Two-Year,Fiber,Cash,0
+42,50,2389,2,Monthly,Fiber,Card,1
+46,62,2045,1,Monthly,DSL,Card,0
+68,36,2401,2,Two-Year,Fiber,Cash,0
+62,1,764,0,Monthly,DSL,Cash,1
+43,21,2568,0,Monthly,Fiber,Card,1
+52,62,2704,0,Two-Year,DSL,Bank Transfer,0
+28,39,556,1,Two-Year,DSL,Cash,0
+60,45,1569,0,Annual,Fiber,Cash,0
+47,33,2541,2,Monthly,Fiber,Card,1
+46,12,1585,3,Annual,None,Cash,1
+58,65,2570,4,Two-Year,Fiber,Bank Transfer,0
+51,56,2826,1,Two-Year,DSL,Cash,0
+21,72,1582,3,Monthly,Fiber,Card,0
+33,62,460,1,Monthly,Fiber,Bank Transfer,1
+27,21,1218,0,Monthly,DSL,Card,0
+56,19,881,1,Monthly,None,Bank Transfer,1
+19,18,1580,0,Annual,Fiber,Card,0
+28,67,1882,0,Monthly,DSL,Bank Transfer,0
+49,41,1552,0,Monthly,DSL,Cash,0
+54,33,828,2,Monthly,Fiber,Bank Transfer,0
+44,70,1113,0,Monthly,Fiber,Card,0
+63,44,2135,1,Monthly,Fiber,Bank Transfer,1
+66,66,372,1,Monthly,Fiber,Bank Transfer,0
+25,71,878,1,Monthly,DSL,Cash,0
+68,6,2710,1,Two-Year,Fiber,Card,0
+50,27,567,4,Monthly,Fiber,Card,1
+51,53,1420,2,Monthly,DSL,Bank Transfer,0
+23,59,859,1,Monthly,DSL,Cash,0
+50,11,582,3,Monthly,DSL,Bank Transfer,1
+56,23,1441,0,Monthly,DSL,Card,0
+48,40,1708,1,Monthly,Fiber,Card,0
+22,58,775,2,Monthly,DSL,Cash,0
+45,9,510,0,Monthly,Fiber,Cash,0
+67,44,663,0,Annual,Fiber,Card,0
+56,22,2059,1,Monthly,Fiber,Card,0
+25,16,2623,0,Monthly,DSL,Card,1
+68,38,786,1,Annual,DSL,Bank Transfer,0
+68,30,1165,1,Monthly,Fiber,Cash,0
+26,46,1228,1,Monthly,None,Card,0
+60,23,1274,3,Monthly,DSL,Cash,1
+39,60,959,2,Monthly,Fiber,Card,0
+49,6,449,1,Monthly,DSL,Cash,1
+41,63,1718,0,Two-Year,Fiber,Card,0
+59,3,1265,1,Two-Year,None,Cash,0
+70,53,1224,1,Two-Year,Fiber,Bank Transfer,0
+60,25,1015,1,Monthly,Fiber,Card,0
+67,28,2810,1,Monthly,Fiber,Card,1
+68,2,1948,0,Monthly,Fiber,Cash,1
+22,51,1430,0,Monthly,DSL,Bank Transfer,0
+31,12,854,0,Monthly,Fiber,Bank Transfer,0
+56,48,2463,0,Monthly,Fiber,Cash,1
+49,53,2699,0,Monthly,DSL,Bank Transfer,1
+20,61,387,1,Monthly,None,Bank Transfer,0
+23,51,2811,0,Monthly,DSL,Bank Transfer,0
+45,22,2189,0,Annual,Fiber,Card,1
+50,54,569,0,Monthly,Fiber,Card,0
+26,60,2334,1,Two-Year,Fiber,Card,0
+27,23,590,1,Monthly,None,Bank Transfer,0
+24,9,437,0,Monthly,DSL,Bank Transfer,1
+47,65,611,1,Monthly,DSL,Cash,1
+18,11,1542,0,Monthly,None,Cash,1
+48,43,1973,0,Monthly,Fiber,Card,0
+43,18,1400,4,Monthly,DSL,Cash,1
+42,10,629,1,Annual,Fiber,Cash,0
+54,56,837,1,Monthly,Fiber,Bank Transfer,1
+45,11,2602,2,Monthly,Fiber,Bank Transfer,1
+56,49,2900,2,Two-Year,Fiber,Card,0
+58,50,2337,1,Monthly,None,Card,1
+66,5,579,3,Annual,Fiber,Card,0
+60,13,2514,2,Monthly,DSL,Bank Transfer,0
+45,58,2169,0,Monthly,DSL,Bank Transfer,0
+44,37,1720,0,Monthly,DSL,Card,1
+30,9,686,1,Monthly,None,Card,0
+49,72,2992,2,Annual,Fiber,Card,0
+25,20,1495,0,Monthly,Fiber,Bank Transfer,0
+67,1,419,1,Monthly,Fiber,Cash,0
+62,67,867,2,Monthly,Fiber,Bank Transfer,0
+24,2,1383,1,Two-Year,None,Card,0
+59,40,468,1,Annual,Fiber,Card,0
+24,72,1174,3,Two-Year,Fiber,Card,0
+56,42,1565,1,Annual,Fiber,Cash,0
+22,43,2862,0,Annual,Fiber,Cash,0
+43,28,533,0,Monthly,DSL,Card,1
+52,10,1858,1,Two-Year,Fiber,Card,0
+56,42,2773,1,Monthly,DSL,Card,1
+40,65,2477,0,Monthly,DSL,Cash,0
+66,7,2798,1,Annual,DSL,Card,0
+59,64,760,3,Monthly,Fiber,Cash,0
+29,30,2464,1,Monthly,DSL,Bank Transfer,0
+53,39,2943,2,Monthly,Fiber,Card,0
+56,12,1180,0,Monthly,Fiber,Cash,0
+35,45,1646,0,Annual,DSL,Bank Transfer,1
+57,14,1733,0,Monthly,DSL,Cash,0
+65,20,1633,3,Annual,Fiber,Card,1
+61,52,1082,1,Monthly,None,Bank Transfer,0
+58,4,2922,1,Annual,Fiber,Bank Transfer,1
+51,33,2883,0,Monthly,DSL,Bank Transfer,0
+32,43,1328,1,Two-Year,None,Card,1
+60,10,2475,2,Monthly,DSL,Bank Transfer,1
+37,22,1373,3,Monthly,DSL,Cash,0
+46,25,2446,3,Monthly,DSL,Cash,0
+34,48,1879,0,Monthly,DSL,Card,0
+34,71,1569,0,Monthly,DSL,Cash,0
+26,61,645,1,Annual,DSL,Cash,1
+68,14,2068,0,Two-Year,Fiber,Card,0
+25,2,1167,0,Annual,DSL,Card,0
+22,4,885,1,Monthly,Fiber,Cash,0
+67,43,821,3,Monthly,None,Card,0
+47,12,2952,2,Annual,Fiber,Card,1
+41,17,578,1,Annual,Fiber,Bank Transfer,0
+57,62,2456,1,Monthly,None,Bank Transfer,1
+38,63,2639,2,Two-Year,Fiber,Bank Transfer,1
+24,61,383,1,Monthly,Fiber,Bank Transfer,0
+56,19,1891,2,Annual,DSL,Cash,0
+27,45,1859,0,Two-Year,Fiber,Cash,0
+47,44,1268,1,Annual,Fiber,Card,0
+68,14,2100,3,Monthly,Fiber,Card,0
+67,40,1403,2,Annual,Fiber,Card,0
+37,38,1487,1,Monthly,Fiber,Bank Transfer,0
+59,29,1465,1,Annual,Fiber,Bank Transfer,0
+50,55,2462,1,Monthly,Fiber,Cash,0
+43,49,2010,1,Annual,Fiber,Bank Transfer,0
+25,39,1323,0,Two-Year,Fiber,Card,0
+37,53,2803,2,Monthly,DSL,Cash,0
+52,55,2466,1,Monthly,DSL,Card,0
+70,41,2819,0,Annual,Fiber,Cash,0
+18,20,2273,0,Monthly,Fiber,Cash,0
+56,55,1357,3,Monthly,None,Cash,0
+62,52,2387,0,Monthly,DSL,Cash,0
+68,71,1189,1,Monthly,Fiber,Card,0
+40,11,1031,3,Annual,Fiber,Bank Transfer,1
+24,31,1518,2,Annual,Fiber,Bank Transfer,0
+32,67,2918,1,Monthly,DSL,Bank Transfer,0
+63,38,1833,1,Monthly,None,Cash,0
+64,68,1336,3,Monthly,None,Bank Transfer,0
+51,1,1547,1,Monthly,Fiber,Card,1
+24,3,1086,0,Annual,Fiber,Cash,0
+24,58,2079,0,Monthly,Fiber,Bank Transfer,0
+43,26,1246,1,Monthly,Fiber,Cash,1
+49,38,1797,0,Two-Year,Fiber,Card,0
+19,31,1298,2,Monthly,DSL,Cash,0
+54,30,1166,1,Annual,Fiber,Card,0
+46,68,2920,2,Monthly,None,Bank Transfer,0
+18,7,1233,5,Monthly,Fiber,Cash,0
+23,56,490,2,Monthly,Fiber,Bank Transfer,1
+42,65,1322,0,Annual,None,Card,1
+56,48,1737,0,Annual,DSL,Cash,0
+61,29,555,3,Monthly,Fiber,Cash,1
+40,12,1125,0,Monthly,DSL,Card,0
+33,50,748,1,Monthly,Fiber,Card,0
+69,34,1652,5,Annual,Fiber,Card,1
+42,11,2253,0,Annual,Fiber,Card,1
+34,26,2915,0,Annual,Fiber,Bank Transfer,0
+41,70,1350,1,Two-Year,DSL,Card,0
+18,20,2631,0,Monthly,Fiber,Cash,0
+34,13,879,1,Annual,DSL,Card,1
+45,50,2408,4,Annual,DSL,Bank Transfer,1
+66,15,1819,1,Monthly,Fiber,Bank Transfer,0
+57,67,2347,1,Two-Year,Fiber,Bank Transfer,0
+59,62,2340,0,Monthly,Fiber,Card,0
+46,71,1738,2,Annual,DSL,Bank Transfer,0
+23,66,995,1,Annual,DSL,Bank Transfer,1
+38,18,1721,1,Two-Year,DSL,Bank Transfer,0
+70,16,2533,0,Monthly,Fiber,Cash,1
+20,25,2921,0,Monthly,Fiber,Bank Transfer,1
+64,34,2805,1,Annual,DSL,Bank Transfer,0
+54,64,790,1,Annual,Fiber,Card,0
+33,53,1913,0,Monthly,DSL,Card,0
+59,47,582,1,Annual,Fiber,Bank Transfer,0
+62,64,2106,2,Monthly,Fiber,Bank Transfer,0
+20,47,2980,1,Annual,DSL,Cash,0
+23,28,442,0,Two-Year,Fiber,Cash,0
+53,30,2073,3,Monthly,DSL,Card,1
+70,38,2853,1,Monthly,Fiber,Bank Transfer,1
+19,7,2588,1,Two-Year,None,Bank Transfer,1
+53,54,1360,1,Annual,DSL,Card,0
+25,47,580,3,Two-Year,None,Bank Transfer,1
+52,53,2795,1,Monthly,DSL,Bank Transfer,1
+51,39,2788,0,Two-Year,DSL,Card,0
+22,57,1863,1,Monthly,DSL,Bank Transfer,0
+54,69,2943,0,Monthly,Fiber,Cash,0
+65,42,312,0,Monthly,Fiber,Card,1
+63,32,1965,1,Annual,DSL,Bank Transfer,0
+19,8,404,0,Two-Year,Fiber,Card,0
+31,57,2827,1,Annual,Fiber,Card,0
+30,66,2137,2,Annual,None,Cash,1
+42,51,2767,2,Monthly,Fiber,Bank Transfer,1
+25,63,1819,0,Monthly,DSL,Card,0
+63,63,524,0,Monthly,DSL,Bank Transfer,0
+59,58,371,0,Monthly,Fiber,Card,1
+60,37,1206,3,Monthly,None,Bank Transfer,0
+28,8,2308,2,Two-Year,Fiber,Card,0
+18,1,707,2,Annual,None,Bank Transfer,1
+66,15,2601,2,Annual,DSL,Bank Transfer,0
+33,32,946,1,Monthly,Fiber,Bank Transfer,0
+52,54,1640,0,Monthly,Fiber,Bank Transfer,0
+66,33,848,0,Monthly,Fiber,Card,0
+19,2,1558,2,Monthly,Fiber,Card,0
+18,16,1521,0,Monthly,Fiber,Card,1
+18,71,314,0,Monthly,None,Bank Transfer,0
+26,72,1833,0,Monthly,Fiber,Bank Transfer,1
+20,28,2424,2,Annual,DSL,Cash,0
+61,58,2828,1,Monthly,Fiber,Card,0
+50,52,1193,0,Monthly,None,Card,1
+69,68,2678,0,Monthly,Fiber,Cash,0
+60,64,2673,6,Monthly,Fiber,Cash,1
+69,46,2969,0,Monthly,DSL,Cash,0
+30,29,1307,0,Monthly,Fiber,Card,0
+33,46,2598,0,Annual,DSL,Card,0
+63,23,1826,0,Monthly,Fiber,Card,1
+30,26,457,1,Two-Year,DSL,Card,1
+21,44,1030,2,Monthly,DSL,Cash,0
+53,42,2115,1,Monthly,DSL,Cash,0
+60,42,733,0,Monthly,Fiber,Cash,0
+69,28,1474,0,Monthly,Fiber,Cash,0
+67,30,2393,1,Monthly,Fiber,Bank Transfer,0
+24,1,704,3,Two-Year,Fiber,Bank Transfer,0
+58,44,1641,2,Monthly,Fiber,Cash,1
+62,42,880,2,Annual,None,Cash,0
+55,68,1749,0,Monthly,DSL,Bank Transfer,0
+61,37,950,1,Monthly,DSL,Cash,0
+62,34,2907,0,Monthly,Fiber,Bank Transfer,1
+41,5,507,0,Monthly,Fiber,Bank Transfer,1
+20,15,2902,1,Monthly,DSL,Cash,0
+42,25,2438,1,Two-Year,Fiber,Bank Transfer,0
+28,28,2611,3,Annual,Fiber,Cash,0
+24,27,2599,0,Two-Year,Fiber,Bank Transfer,1
+24,29,806,1,Monthly,DSL,Card,1
+54,56,2814,4,Annual,None,Card,0
+44,10,1905,0,Annual,Fiber,Bank Transfer,0
+46,24,2898,1,Annual,Fiber,Bank Transfer,0
+57,12,2671,1,Two-Year,Fiber,Bank Transfer,0
+47,23,1865,1,Annual,Fiber,Cash,0
+51,50,1311,0,Two-Year,DSL,Card,0
+22,4,616,0,Annual,Fiber,Card,0
+63,25,573,1,Monthly,DSL,Cash,0
+41,2,1352,1,Annual,Fiber,Bank Transfer,0
+26,69,2490,0,Monthly,Fiber,Bank Transfer,1
+61,53,1664,0,Two-Year,None,Card,0
+56,18,1601,2,Annual,Fiber,Bank Transfer,0
+20,15,960,3,Monthly,DSL,Bank Transfer,1
+28,8,1824,2,Monthly,Fiber,Bank Transfer,0
+18,35,2023,1,Monthly,None,Card,0
+32,55,2952,0,Monthly,Fiber,Bank Transfer,0
+23,43,2270,1,Monthly,Fiber,Bank Transfer,0
+55,64,1940,0,Annual,DSL,Card,1
+45,25,2758,0,Annual,Fiber,Card,1
+69,21,1447,0,Annual,Fiber,Cash,1
+57,35,2825,2,Monthly,None,Cash,1
+50,15,1299,0,Monthly,DSL,Bank Transfer,0
+44,71,645,1,Monthly,DSL,Cash,0
+20,14,1427,2,Two-Year,DSL,Cash,0
+21,35,647,3,Monthly,DSL,Card,0
+50,38,619,1,Monthly,None,Bank Transfer,0

@@ -1,0 +1,1 @@
+Neural Network (MLPClassifier) test results\nAccuracy: 0.696\nPrecision: 0.600\nRecall: 0.205\nF1: 0.305\nTraining iterations: 52\n

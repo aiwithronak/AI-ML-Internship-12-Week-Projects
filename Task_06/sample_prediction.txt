@@ -1,0 +1,2 @@
+Best model: Multiple Linear Regression
+Predicted price: INR 6,044,172

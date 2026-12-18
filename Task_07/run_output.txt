@@ -1,0 +1,15 @@
+K-Means customer segmentation completed.
+\nCluster selection metrics:\n  k     inertia  silhouette_score
+ 2 1267.960041          0.563894
+ 3  609.301507          0.525337
+ 4  539.175480          0.396872
+ 5  487.195788          0.354730
+ 6  449.469447          0.356279
+ 7  414.238418          0.340260
+ 8  381.128653          0.238905
+\nSegment profiles:\n          Annual_Income_INR  Annual_Spend_INR  Store_Visits_Per_Month  Loyalty_Score  Customer_Count  Segment_Name
+Cluster                                                                                                          
+0                 30365.49            926.84                    2.04           2.50             270   Lower Spend
+1                118727.28           6485.15                    8.44           7.94             142  Higher Spend
+2                 64981.38           2551.59                    4.85           5.47             338     Mid Spend
+\nSilhouette score for k=3: 0.525

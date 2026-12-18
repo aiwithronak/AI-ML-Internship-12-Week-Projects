@@ -1,0 +1,4 @@
+Cluster,Annual_Income_INR,Annual_Spend_INR,Store_Visits_Per_Month,Loyalty_Score,Customer_Count,Segment_Name
+0,30365.49,926.84,2.04,2.5,270,Lower Spend
+1,118727.28,6485.15,8.44,7.94,142,Higher Spend
+2,64981.38,2551.59,4.85,5.47,338,Mid Spend

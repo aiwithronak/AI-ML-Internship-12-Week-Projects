@@ -1,0 +1,16 @@
+End-to-End Wine Cultivar Classification Capstone
+Selected model: Support Vector Machine
+Test accuracy: 0.9722
+Test macro precision: 0.9778
+Test macro recall: 0.9667
+Test macro F1: 0.9710
+Train-test macro F1 gap: 0.0290
+
+Model comparison:
+                  model  mean_cv_f1_macro  std_cv_f1_macro  accuracy  precision_macro  recall_macro  f1_macro
+ Support Vector Machine          0.993825         0.012351  0.972222         0.977778      0.966667  0.970962
+  Random Forest (tuned)          0.985974         0.017210  1.000000         1.000000      1.000000  1.000000
+    Logistic Regression          0.979830         0.027771  0.972222         0.977778      0.966667  0.970962
+Random Forest (default)          0.978923         0.028548  1.000000         1.000000      1.000000  1.000000
+
+Caution: results are from a small benchmark dataset; do not interpret them as production performance.

@@ -1,0 +1,6 @@
+Dataset: Wine Recognition dataset
+Packaged source: scikit-learn built-in load_wine dataset loader.
+Original source: UCI Machine Learning Repository — Wine dataset.
+Documentation: https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_wine.html
+Records: 178; numeric input features: 13; target classes: 3.
+This is a public educational benchmark dataset, not synthetic data and not data collected from the user.

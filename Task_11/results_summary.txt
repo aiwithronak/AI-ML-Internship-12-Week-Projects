@@ -1,0 +1,23 @@
+Task 11 — Feature Engineering, Selection and Hyperparameter Tuning
+
+Best 5-fold CV F1-score: 0.5988
+Test accuracy: 0.6875
+Test precision: 0.5825
+Test recall: 0.6522
+Test F1-score: 0.6154
+Test ROC-AUC: 0.7463
+Train-test F1 gap: 0.0926
+
+Baseline Logistic Regression test F1-score: 0.6030
+
+Overfitting check: compare train F1, cross-validation F1 and held-out test F1. A large positive train-test gap may indicate overfitting; do not judge from training score alone.
+
+Best parameters:
+{
+  "model__n_estimators": 160,
+  "model__min_samples_split": 2,
+  "model__min_samples_leaf": 2,
+  "model__max_features": "log2",
+  "model__max_depth": 5,
+  "feature_selection__k": 16
+}

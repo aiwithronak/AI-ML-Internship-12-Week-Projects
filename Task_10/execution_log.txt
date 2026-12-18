@@ -1,0 +1,6 @@
+TF-IDF + Logistic Regression sentiment classification\nAccuracy: 1.0000\nWeighted precision: 1.0000\nWeighted recall: 1.0000\nWeighted F1: 1.0000\n
+Class distribution:
+sentiment_name
+Negative    450
+Positive    450
+Neutral     300

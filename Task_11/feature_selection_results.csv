@@ -1,0 +1,23 @@
+feature,f_score,selected
+categorical__contract_type_Month-to-month,99.08799247628433,True
+categorical__contract_type_Two year,72.36618421728325,True
+numeric__tenure_months,23.682589924819595,True
+numeric__tenure_years,23.68258992481957,True
+numeric__support_tickets,20.440784016991245,True
+numeric__support_rate,13.608257435471657,True
+categorical__contract_type_One year,11.735537129276688,True
+numeric__monthly_charges,11.51560219358788,True
+categorical__streaming_Yes,3.3295341979327984,True
+categorical__streaming_No,3.3295341979326816,True
+numeric__charge_per_service,3.269041835254556,True
+categorical__paperless_billing_Yes,1.4200432908118934,True
+categorical__paperless_billing_No,1.4200432908118934,True
+categorical__payment_method_Bank transfer,1.1788475193814154,True
+categorical__payment_method_Card,0.45708991389729514,True
+categorical__payment_method_E-wallet,0.17754425255070916,True
+numeric__service_count,0.17730837187733076,False
+categorical__internet_service_DSL,0.01845177783239525,False
+categorical__internet_service_Fiber,0.01845177783233325,False
+categorical__phone_service_Yes,0.0033167626810635185,False
+categorical__phone_service_No,0.0033167626806973843,False
+numeric__age,0.0029992478568125476,False
