@@ -38,4 +38,18 @@ Some projects use synthetic practice datasets generated for demonstrating the re
 
 ## Author
 
-Add your name and internship program details here before publishing, if required by your institute.
+**Name:** Ronak Shrikant Chavan  
+**GitHub:** [@aiwithronak]
+**GitHub Profile:** [https://github.com/aiwithronak]
+
+### Internship Information
+- **Organization:** Next Gen Software Hub Pvt. Ltd.
+- **Program:** 12 Weeks Virtual Internship
+- **Domain:** Artificial Intelligence & Machine Learning (AI & ML)
+- **Duration:** 23 September 2026 – 16 December 2026
+- **Certificate ID:** NGSH-CERT-2026-583276
+
+### Project Repository
+**AI/ML Internship – 12 Week Projects**
+
+This repository contains the practical projects completed as part of my AI & ML internship, covering Python programming, data analysis, machine learning, deep learning, NLP, model evaluation and end-to-end AI applications.
