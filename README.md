@@ -38,7 +38,7 @@ Some projects use synthetic practice datasets generated for demonstrating the re
 
 ## Author
 
-**Name:** Ronak Shrikant Chavan  
+**Name:** Ronak Chavan  
 **GitHub:** [@aiwithronak]
 **GitHub Profile:** [https://github.com/aiwithronak]
 
